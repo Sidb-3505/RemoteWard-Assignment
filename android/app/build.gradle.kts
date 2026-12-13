@@ -4,7 +4,7 @@ plugins {
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
     id("com.google.gms.google-services")
     id("dev.flutter.flutter-gradle-plugin")
-}
+} 
 
 android {
     namespace = "com.example.user_feedback_app"
